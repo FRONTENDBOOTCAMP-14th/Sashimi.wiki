@@ -27,7 +27,7 @@
 | 🗑️ Remove | 파일을 삭제하는 작업만 수행하는 경우                       |
 | 🔀 Merge  | Pull 과정 중 현재 commit과 자동 병합이 일어날 때           |
 | 🏗️ Build  | 새로운 라이브러리 혹은 패키지 설치                          |
-```| ♿️ accessibility | 접근성 전반 관련 이슈 (코드 추가 혹은 변경)           |```
+| ♿️ accessibility | 접근성 전반 관련 이슈 (코드 추가 혹은 변경)           |
 
 # git branch 전략 
 
