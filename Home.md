@@ -15,19 +15,38 @@
 
 ## 📆 데일리 스크럼 (5월 27일 ~ 6월 4일)
 
-- **2025.05.27**  
-  - ✅ PR 규칙 설정
-  - ✅ WIKI 홈 추가 및 수정  
-  - ⏳ 페이지 디자인 구상 중
+<details markdown="1">
+  <summary><b>2025.05.27</b></summary>
+  <div>
+    <ul>
+      <li>✅ PR 규칙 설정</li>
+      <li>✅ WIKI 홈 추가 및 수정</li>
+      <li>✅ ⏳ 페이지 디자인 구상 중</li>
+    </ul>
+  </div>
+</details>
 
-- **2025.05.28**  
-  *(작성 예정)*
+
+<details markdown="1">
+  <summary><b>2025.05.28</b></summary>
+  <div>
+    <ul>
+      <li>(작성 예정)</li>
+    </ul>
+  </div>
+</details>
 
 ---
 
 ## 📝 스프린트 회의 (5월 27일 ~ 6월 4일)
--  **2025.05.27**  
-...
+<details markdown="1">
+  <summary><b>2025.05.27</b></summary>
+  <div>
+    <ul>
+      <li>(작성 예정)</li>
+    </ul>
+  </div>
+</details>
 
 ---
 
