@@ -31,5 +31,9 @@
 
 # git branch 전략 
 
-git flow vs github flow
+main - 메인 브랜치, 실제 배포되는 브랜치
+
+develop - 개발 소스코드들을 관리하는 브랜치
+
+feature - 작업단위들을 나누는 브랜치
 
