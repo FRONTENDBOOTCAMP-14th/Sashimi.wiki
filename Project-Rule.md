@@ -7,6 +7,8 @@
 
 * id 보단 class 사용을 적극 권장,
 * 색상/폰트 등은 변수로 정의해 관리,
+* .svg를 사용시 img tag로 불러오는 형식을 적극 권장
+* 반응형 이미지 불러올시 picture tag 보단 background-image 요소 적극 권장 (추후 리펙토링 가능)
 
 # git 커밋메세지 컨벤션
 
