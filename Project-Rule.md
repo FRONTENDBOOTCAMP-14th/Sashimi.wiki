@@ -30,5 +30,5 @@
 
 # git branch 전략 
 
-정해야함
+git flow vs github flow
 
