@@ -42,5 +42,5 @@ feature - 작업단위들을 나누는 브랜치
 ## branch 생성
 > 타입/기능
 
-ex) Feat/login 
+ex) feat/login 
 
