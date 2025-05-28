@@ -33,8 +33,24 @@
 <details markdown="1">
   <summary><b>2025.05.28</b></summary>
   <div>
+    <strong>박민성</strong>
     <ul>
-      <li>(작성 예정)</li>
+      <li>✅ 로그인 폼 요소 관련 컴포넌트 마크업 및 스타일링</li>
+    </ul>
+    <strong>조장원</strong>
+    <ul>
+      <li>✅ 컴포넌트 레이아웃 스타일링 및 메인 페이지 컴포넌트 요소 마크업 및 스타일링</li>
+    </ul>
+    <strong>전지연</strong>
+    <ul>
+      <li>✅ 랜딩 페이지 아이콘, 이미지 추가 완료</li>
+      <li>✅ 랜딩 페이지 컴포넌트 마크업 완료</li>
+      <li>✅ 랜딩 페이지 리소스 스타일링 완료</li>
+    </ul>
+    <strong>장효정</strong>
+    <ul>
+      <li>✅ 헤더 컴포넌트 마크업 및 스타일링</li>
+      <li>✅ 헤더 컴포넌트 반응형 적용</li>
     </ul>
   </div>
 </details>
