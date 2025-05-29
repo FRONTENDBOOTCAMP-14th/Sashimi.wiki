@@ -75,7 +75,7 @@
     <ul>
       <li>✅ 랜딩페이지 스타일링 완성</li>
       <li>✅ 프로필 icon, text, profile thumbnail, resource 마크업 및 스타일링 완료</li>
-      <li>✅ 프로필 편집 및 완료 버튼 마크업 및 스타일링 진행 예정</li>
+      <li>✅ 프로필 편집/완료 버튼 마크업 및 스타일링 완료</li>
     </ul>
     <strong>장효정</strong>
     <ul>
