@@ -31,7 +31,7 @@
 
 
 <details markdown="1">
-  <summary><b>2025.05.29</b></summary>
+  <summary><b>2025.05.28</b></summary>
   <div>
     <strong>박민성</strong>
     <ul>
@@ -56,7 +56,7 @@
 </details>
 
 <details markdown="1">
-  <summary><b>2025.05.28</b></summary>
+  <summary><b>2025.05.29</b></summary>
   <div>
     <strong>박민성</strong>
     <ul>
