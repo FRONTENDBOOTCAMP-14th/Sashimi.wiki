@@ -90,8 +90,7 @@
   <div>
     <strong>박민성</strong>
     <ul>
-      <li>✅ </li>
-      <li>✅ </li>
+      <li>✅ login페이지 제작시작</li>
     </ul>
     <strong>조장원</strong>
     <ul>
