@@ -88,6 +88,7 @@
 <details markdown="1">
   <summary><b>2025.05.30</b></summary>
   <div>
+    <strong>페이지 컴포넌트 함께 논의 후 제작</strong>
     <strong>박민성</strong>
     <ul>
       <li>✅ </li>
@@ -109,8 +110,7 @@
     </ul>
     <strong>장효정</strong>
     <ul>
-      <li>✅ 헤더 컴포넌트 스타일링 코드 일부 수정</li>
-      <li>✅ 푸터 컴포넌트 마크업 및 스타일링 작성</li>
+      <li>✅ profile 페이지 제작 시작</li>
     </ul>
   </div>
 </details>
