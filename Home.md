@@ -94,12 +94,7 @@
     </ul>
     <strong>조장원</strong>
     <ul>
-      <li>✅ 컴포넌트 layout 스타일링 수정</li>
-      <li>✅ main 컴포넌트 마크업 리팩토링</li>
-      <li>✅ main 컴포넌트 스타일링</li>
-      <li>✅ search 컴포넌트 마크업</li>
-      <li>✅ search 컴포넌트 스타일링</li>
-    </ul>
+      <li>✅ main페이지 제작시작</li></ul>
     <strong>전지연</strong>
     <ul>
       <li>✅ 백그라운드 이미지를 인라인 처리, class 명 수정 및 삭제, 컴포넌트 wrap하는 div 추가</li>
