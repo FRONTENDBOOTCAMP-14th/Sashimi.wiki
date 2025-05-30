@@ -102,9 +102,8 @@
     </ul>
     <strong>전지연</strong>
     <ul>
-      <li>✅ 랜딩페이지 스타일링 완성</li>
-      <li>✅ 프로필 icon, text, profile thumbnail, resource 마크업 및 스타일링 완료</li>
-      <li>✅ 프로필 편집/완료 버튼 마크업 및 스타일링 완료</li>
+      <li>✅ 백그라운드 이미지를 인라인 처리, class 명 수정 및 삭제, 컴포넌트 wrap하는 div 추가</li>
+      <li>✅ landing 패이지 제작 시작</li>
     </ul>
     <strong>장효정</strong>
     <ul>
