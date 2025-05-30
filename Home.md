@@ -98,7 +98,7 @@
     <strong>전지연</strong>
     <ul>
       <li>✅ 백그라운드 이미지를 인라인 처리, class 명 수정 및 삭제, 컴포넌트 wrap하는 div 추가</li>
-      <li>✅ landing 패이지 제작 시작</li>
+      <li>✅ landing 페이지 제작 시작</li>
     </ul>
     <strong>장효정</strong>
     <ul>
