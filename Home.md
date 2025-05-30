@@ -90,8 +90,8 @@
   <div>
     <strong>박민성</strong>
     <ul>
-      <li>✅ login관련 컴포넌트 리팩토링 및 접근성 기능 추가</li>
-      <li>✅ 모달 컴포넌트 마크업 및 디자인 완료</li>
+      <li>✅ </li>
+      <li>✅ </li>
     </ul>
     <strong>조장원</strong>
     <ul>
