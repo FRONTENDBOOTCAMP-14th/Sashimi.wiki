@@ -88,7 +88,6 @@
 <details markdown="1">
   <summary><b>2025.05.30</b></summary>
   <div>
-    <strong>페이지 컴포넌트 함께 논의 후 제작</strong>
     <strong>박민성</strong>
     <ul>
       <li>✅ </li>
