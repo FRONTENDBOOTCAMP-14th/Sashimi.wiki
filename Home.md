@@ -27,8 +27,6 @@
 
 </details>
 
----
-
 <details>
 <summary>🗓️ 2025.05.28 (Day 2) - 개별 컴포넌트 마크업 & 스타일링 시작</summary>
 
