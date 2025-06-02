@@ -206,8 +206,3 @@
 
 - ❌ `<dialog>` 요소 사용하지 않음 → `<div>`로 모달 구성 시에는 **ARIA 속성 직접 추가 필요**
 - 📘 [모달 접근성 구현 가이드 (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/)
-
----
-
-📝 **요약 키워드**:  
-`대체 텍스트`, `aria`, `label`, `type 속성`, `시맨틱 요소`, `컴포넌트 재사용`, `모달 접근성`, `불필요한 마크업 최소화`
