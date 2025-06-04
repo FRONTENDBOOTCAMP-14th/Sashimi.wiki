@@ -120,8 +120,6 @@
 
 </details>
 
----
-
 <details>
 <summary>🗓️ 2025.06.03 (Day 6) – 인덱스 workflow 영역 제작</summary>
 
@@ -144,8 +142,6 @@
   - workflow - timeline 영역 제작
 
 </details>
-
----
 
 <details>
 <summary>🗓️ 2025.06.04 (Day 7) – 프로젝트 최종 완성 및 마무리</summary>
