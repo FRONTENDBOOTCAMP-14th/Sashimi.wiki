@@ -6,10 +6,10 @@
 
 | 이름   | 역할    | GitHub ID | 주요 담당 |
 |--------|---------|-----------|-----------|
-| 박민성 | 🧭 PM, FE  | [@PMS990126](https://github.com/PMS990126) | 일정 관리, (추후 업로드 예정)
-| 조장원 | 🛠️ PL, FE  | [@Jandi95](https://github.com/Jandi95)  | 코드 구조, (추후 업로드 예정)
-| 장효정 | 🎨 FE    | [@wjjhhj0914](https://github.com/wjjhhj0914)  | (추후 업로드 예정)
-| 전지연 | 💻 FE    | [@jeonjyeon](https://github.com/jeonjyeon) | (추후 업로드 예정)
+| 박민성 | 🧭 PM, FE  | [@PMS990126](https://github.com/PMS990126) | 일정 관리, 로그인·모달 컴포넌트, 로그인·비밀번호 찾기·회원가입 페이지
+| 조장원 | 🛠️ PL, FE  | [@Jandi95](https://github.com/Jandi95)  | 코드 구조, 메인·검색 컴포넌트, 메인 페이지 및 총괄
+| 장효정 | 🎨 FE    | [@wjjhhj0914](https://github.com/wjjhhj0914)  | 헤더·푸터 컴포넌트, 검색·프로필 페이지
+| 전지연 | 💻 FE    | [@jeonjyeon](https://github.com/jeonjyeon) | 랜딩·프로필 컴포넌트, 랜딩·프로필 페이지
 
 ---
 
@@ -224,7 +224,6 @@
 
 </details>
 
----
 
 ## 👨🏻‍💻 박민성
 
@@ -264,7 +263,6 @@
 
 </details>
 
----
 
 ## 👨🏻‍💼 조장원
 
@@ -304,7 +302,6 @@
 
 </details>
 
----
 
 ## 👩🏻‍💻 전지연
 
@@ -335,7 +332,6 @@
 
 </details>
 
----
 
 ## 👩🏻 장효정
 
