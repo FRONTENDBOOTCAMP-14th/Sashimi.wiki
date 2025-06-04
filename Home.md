@@ -12,7 +12,7 @@
 | 전지연 | 💻 FE    | [@jeonjyeon](https://github.com/jeonjyeon) | 랜딩·프로필 컴포넌트, 랜딩·프로필 페이지
 
 ---
-## 타임라인
+## 🕐타임라인
 백로그 링크 : https://github.com/orgs/FRONTENDBOOTCAMP-14th/projects/8
 
 ---
