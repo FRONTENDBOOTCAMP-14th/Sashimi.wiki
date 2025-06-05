@@ -10,7 +10,30 @@
 | 조장원 | 🛠️ PL, FE  | [@Jandi95](https://github.com/Jandi95)  | 코드 구조, 메인·검색 컴포넌트, 메인 페이지 및 총괄
 | 장효정 | 🎨 FE    | [@wjjhhj0914](https://github.com/wjjhhj0914)  | 헤더·푸터 컴포넌트, 검색·프로필 페이지
 | 전지연 | 💻 FE    | [@jeonjyeon](https://github.com/jeonjyeon) | 랜딩·프로필 컴포넌트, 랜딩·프로필 페이지
-
+---
+## 🗂️ 프로젝트 구조
+```markdown
+📦 project-root
+├── 📂 public
+│   ├── 📂 icon
+│   ├── 📂 images
+│   ├── ⭐ favicon.ico
+├── 📂 src
+│   ├── 📂 common      # 리셋, 테마, 접근성 등 파일
+│   ├── 📂 components  # 재사용 가능한 UI 컴포넌트
+│   ├── 📂 page       # 각 페이지별 HTML 파일
+├── ├── 📜 layout.css
+├── ├── 📜 layout.html
+├── ├── 📜 main.js
+├── ├── 📜 style.css
+├── 📜 .gitignore
+├── 📜 .prettierrc.cjs
+├── 📜 index.html
+├── 📜 package-lock.json
+├── 📜 package.json
+├── 📜 README.md
+└── 📜 vite.config.js
+```
 ---
 ## 🕐 타임라인
 백로그 링크 : https://github.com/orgs/FRONTENDBOOTCAMP-14th/projects/8
