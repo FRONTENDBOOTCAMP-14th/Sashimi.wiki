@@ -17,6 +17,7 @@
 ├── 📂 public
 │   ├── 📂 icon
 │   ├── 📂 images
+│   ├── 📂 js
 │   ├── ⭐ favicon.ico
 ├── 📂 src
 │   ├── 📂 common      # 리셋, 테마, 접근성 등 파일
